@@ -276,3 +276,21 @@ footer {
         height: 150px; /* slightly smaller images on tiny phones */
     }
 }
+@media (max-width: 768px) {
+    .nav-links {
+        gap: 5px;              /* less space between links */
+    }
+
+    .nav-links li {
+        margin-left: 0;        /* remove side spacing */
+    }
+
+    .nav-links a {
+        font-size: 1rem;       /* smaller text */
+        padding: 5px 0;        /* reduce vertical padding */
+    }
+
+    header {
+        padding: 8px 0;        /* slightly smaller header */
+    }
+}
