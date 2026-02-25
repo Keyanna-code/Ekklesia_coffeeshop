@@ -14,6 +14,8 @@ body {
 
 h1, h2, h3 {
     font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    width: 100%;
 }
 
 /* Container */
@@ -33,7 +35,7 @@ header {
     transition: transform 0.3s ease;
 }
 header.hide {
-    transform: translateY(-100%);
+    transform: translateY(-90%);
 }
 .navbar {
     display: flex;
