@@ -273,24 +273,24 @@ footer {
     }
 
     .menu-item img {
-        height: 150px; /* slightly smaller images on tiny phones */
+        height: 150px; 
     }
 }
 @media (max-width: 768px) {
     .nav-links {
-        gap: 5px;              /* less space between links */
+        gap: 5px;             
     }
 
     .nav-links li {
-        margin-left: 0;        /* remove side spacing */
+        margin-left: 0;       
     }
 
     .nav-links a {
-        font-size: 1rem;       /* smaller text */
-        padding: 5px 0;        /* reduce vertical padding */
+        font-size: 1rem;       
+        padding: 5px 0;        
     }
 
     header {
-        padding: 8px 0;        /* slightly smaller header */
+        padding: 5px 0;        
     }
 }
