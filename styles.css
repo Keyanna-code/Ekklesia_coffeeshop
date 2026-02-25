@@ -32,7 +32,9 @@ header {
     z-index: 1000;
     transition: transform 0.3s ease;
 }
-
+header.hide {
+    transform: translateY(-100%);
+}
 .navbar {
     display: flex;
     justify-content: space-between;
