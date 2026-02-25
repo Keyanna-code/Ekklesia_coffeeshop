@@ -150,7 +150,7 @@ header {
 /* Menu Grid */
 .menu-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); /* ensures at least 2 items per row */
     gap: 20px;
     width: 100%;
     margin: 0 auto 30px auto;
@@ -167,8 +167,8 @@ header {
 
 .menu-item img {
     width: 100%;
-    height: auto;
-    max-height: 200px;
+    height: 200px; /* fixed height for uniformity */
+    object-fit: cover; /* keeps image proportional, crops excess */
     border-radius: 10px;
     margin-bottom: 10px;
 }
@@ -231,13 +231,13 @@ footer {
 }
 
 /* Responsive Media Queries */
-@media (max-width: 1024px){
+@media (max-width: 1024px) {
     .hero-text h1 {
         font-size: 2.5rem;
     }
 }
 
-@media (max-width: 768px){
+@media (max-width: 768px) {
     .hero {
         height: 60vh;
     }
@@ -258,12 +258,21 @@ footer {
     }
 }
 
-@media (max-width: 480px){
+@media (max-width: 480px) {
     .hero-text p {
         font-size: 1.2rem;
     }
 
     .shop-name {
         font-size: 1.2rem;
+    }
+
+    /* ensure menu grid never drops below 2 items per row */
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .menu-item img {
+        height: 150px; /* slightly smaller images on tiny phones */
     }
 }
