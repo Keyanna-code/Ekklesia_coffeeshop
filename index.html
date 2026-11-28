@@ -1,170 +1,244 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ekklesia_website</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ekklesia Coffee Shop</title>
+  <meta name="description" content="Ekklesia Coffee Shop: freshly brewed espresso, cold drinks, sandwiches and cakes, made with care.">
+  <meta name="theme-color" content="#2b1b14">
+  <meta property="og:title" content="Ekklesia Coffee Shop">
+  <meta property="og:description" content="Freshly brewed coffee, just for you.">
+  <meta property="og:image" content="https://github.com/CodeVibes-MahmoudIbrahim/Coffee-Website/blob/main/hero.jpg?raw=true">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232b1b14'/%3E%3Cpath d='M16 26h26v10a13 13 0 0 1-26 0z' fill='%23e8b04b'/%3E%3Cpath d='M42 29h3a5 5 0 0 1 0 10h-4' stroke='%23e8b04b' stroke-width='3.5' fill='none'/%3E%3Cpath d='M24 12c-2 3 2 5 0 8M32 12c-2 3 2 5 0 8' stroke='%23f6ede3' stroke-width='2.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-   <header>
-    <nav class="navbar container">
-        <div class="logo">
-            <img src="https://www.creativefabrica.com/wp-content/uploads/2023/07/06/Coffee-cup-vector-logo-design-Graphics-73825280-1.jpg" alt="cofee shop">
-        </div>
-        <div class="left">
-        <span class="shop-name">Ekklesia Coffee Shop</span></div>
-        <ul class="nav-links">
-            <li><a href="#home" class="active">Home</a></li>
-            <li><a href="#menu" >Menu</a></li>
-            <li><a href="#about" >About</a></li>
-            
-        </ul>
+  <a class="skip-link" href="#menu">Skip to menu</a>
+
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Main">
+      <a href="#home" class="brand" aria-label="Ekklesia Coffee Shop home">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M16 26h26v10a13 13 0 0 1-26 0z" fill="currentColor"/>
+          <path d="M42 29h3a5 5 0 0 1 0 10h-4" stroke="currentColor" stroke-width="3.5" fill="none"/>
+          <path class="steam" d="M24 12c-2 3 2 5 0 8M32 12c-2 3 2 5 0 8" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-name">Ekklesia<small>Coffee Shop</small></span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#visit">Visit</a></li>
+        <li><a class="nav-cta" href="https://www.instagram.com/ekklesia_coffee_shop" target="_blank" rel="noopener">Follow us</a></li>
+      </ul>
     </nav>
-   </header>
-   <section id="home" class="hero">
-    <div class="hero-overlay">
-        <div class="hero-text">
-            <h1>Freshly Brewed Coffee,<br>Just for You</h1>
-            <p>Experience the perfect cup every time at
-                <span>Ekklesia Coffee Shop</span>
-            </p>
-            <a href="#menu" class="btn">View Menu</a>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-content container">
+        <p class="eyebrow reveal">Ekklesia Coffee Shop</p>
+        <h1 class="reveal">Freshly brewed coffee,<br><em>just for you.</em></h1>
+        <p class="hero-sub reveal">Rich espresso, cold drinks, fresh sandwiches and homemade cakes. Come in and stay a while.</p>
+        <div class="hero-actions reveal">
+          <a href="#menu" class="btn btn-primary">View the menu</a>
+          <a href="#about" class="btn btn-ghost">Our story</a>
+        </div>
+      </div>
+      <a href="#highlights" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- HIGHLIGHTS -->
+    <section id="highlights" class="highlights container">
+      <div class="highlight reveal">
+        <div class="highlight-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M5 8h12v5a6 6 0 0 1-12 0zM17 9h1.5a2.5 2.5 0 0 1 0 5H17M8 3c-.8 1 .8 2 0 3M11 3c-.8 1 .8 2 0 3"/></svg>
+        </div>
+        <h3>Brewed to order</h3>
+        <p>Every cup is pulled fresh, never sitting around.</p>
+      </div>
+      <div class="highlight reveal">
+        <div class="highlight-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 11h16M5 11c0-4 3-6 7-6s7 2 7 6M5 11l1 3h12l1-3M6 14v1a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-1"/></svg>
+        </div>
+        <h3>Made fresh daily</h3>
+        <p>Sandwiches and cakes prepared every morning.</p>
+      </div>
+      <div class="highlight reveal">
+        <div class="highlight-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
+        </div>
+        <h3>A place to gather</h3>
+        <p>Ekklesia means "gathering". Bring a friend.</p>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="menu">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">What we serve</p>
+          <h2>Our Menu</h2>
         </div>
 
-    </div>
-   </section>
-   <section id="menu" class="menu container">
-    <h2 class="section-title">Our Menu</h2>
-    <h2 class="type-title">Hot Drinks</h2>
-    <div class="menu-grid">
-    <div class="menu-item">
-        <img src="https://github.com/CodeVibes-MahmoudIbrahim/Coffee-Website/blob/main/coffee1.jpeg?raw=true" alt="Espresso">
-        <h3>Espresso</h3>
-        <p>Strong and bold coffee shot</p>
-        <span>100,000 L.L</span>
-    </div>
-    <div class="menu-item">
-        <img src="https://github.com/CodeVibes-MahmoudIbrahim/Coffee-Website/blob/main/coffee3.jpg?raw=true" alt="Cappucchino">
-        <h3>Cappucchino</h3>
-        <p>Perfect blend of espresso,milk & foam</p>
-        <span>200,000 L.L</span>
-    </div>
-    <div class="menu-item">
-        <img src="https://midwestniceblog.com/wp-content/uploads/2024/11/easy-white-mocha.jpg" alt="Mocha">
-        <h3>Mocha</h3>
-        <p>about mocha</p>
-        <span>250,000 L.L</span>
-    </div>
-    <div class="menu-item">
-        <img src="https://github.com/CodeVibes-MahmoudIbrahim/Coffee-Website/blob/main/coffee2.jpg?raw=true" alt="Latte">
-        <h3>Latte</h3>
-        <p>about Latte</p>
-        <span>200,000 L.L</span>
-    </div>
-</div>
-<h2 class="type-title">Cold Drinks</h2>
-<div class="menu-grid">
- <div class="menu-item">
-        <img src="https://diethood.com/wp-content/uploads/2018/07/Frappe-Coffee.jpg" alt="Frappe">
-        <h3>Frappe</h3>
-        <p>about frappe</p>
-        <span>300,000 L.L</span>
-    </div>
-    <div class="menu-item">
-        <img src="https://www.cacaobrew.co.uk/cdn/shop/articles/Iced_Chocolate2_bc38211b-194b-4ae7-9c8f-75e5cbb96100.jpg?v=1754420953" alt="Iced Chocolate">
-        <h3>Iced Chocolate</h3>
-        <p>about drink</p>
-        <span>300,000 L.L</span>
-    </div>
-     <div class="menu-item">
-        <img src="https://www.cacaobrew.co.uk/cdn/shop/articles/Iced_Chocolate2_bc38211b-194b-4ae7-9c8f-75e5cbb96100.jpg?v=1754420953" alt="drink">
-        <h3>drink</h3>
-        <p>about drink</p>
-        <span>300,000 L.L</span>
-    </div>
+        <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+          <button class="tab active" role="tab" aria-selected="true" data-filter="all">All</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="hot">Hot Drinks</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="cold">Cold Drinks</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="sandwich">Sandwiches</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="cake">Cakes</button>
+        </div>
 
-</div>
-<h2 class="type-title">Sandwiches</h2>
-<div class="menu-grid">
- <div class="menu-item">
-        <img src="https://www.momables.com/wp-content/uploads/2024/03/Grilled-turkey_RC.jpg" alt="Turkey&cheese">
-        <h3>Turkey & Cheese</h3>
-        <p>about sandwich</p>
-        <span>370,000 L.L</span>
-    </div>
+        <div class="menu-grid" id="menu-grid">
+          <!-- Hot drinks -->
+          <article class="menu-item" data-category="hot">
+            <div class="menu-img"><img loading="lazy" src="https://github.com/CodeVibes-MahmoudIbrahim/Coffee-Website/blob/main/coffee1.jpeg?raw=true" alt="Espresso"><span class="tag">Hot</span></div>
+            <div class="menu-body">
+              <div class="menu-row"><h3>Espresso</h3><span class="price">100,000 <small>L.L</small></span></div>
+              <p>A strong, bold shot with a rich crema.</p>
+            </div>
+          </article>
+          <article class="menu-item" data-category="hot">
+            <div class="menu-img"><img loading="lazy" src="https://github.com/CodeVibes-MahmoudIbrahim/Coffee-Website/blob/main/coffee3.jpg?raw=true" alt="Cappuccino"><span class="tag">Hot</span></div>
+            <div class="menu-body">
+              <div class="menu-row"><h3>Cappuccino</h3><span class="price">200,000 <small>L.L</small></span></div>
+              <p>Espresso, steamed milk and velvety foam in balance.</p>
+            </div>
+          </article>
+          <article class="menu-item" data-category="hot">
+            <div class="menu-img"><img loading="lazy" src="https://midwestniceblog.com/wp-content/uploads/2024/11/easy-white-mocha.jpg" alt="Mocha"><span class="tag">Hot</span></div>
+            <div class="menu-body">
+              <div class="menu-row"><h3>Mocha</h3><span class="price">250,000 <small>L.L</small></span></div>
+              <p>Espresso and chocolate with steamed milk.</p>
+            </div>
+          </article>
+          <article class="menu-item" data-category="hot">
+            <div class="menu-img"><img loading="lazy" src="https://github.com/CodeVibes-MahmoudIbrahim/Coffee-Website/blob/main/coffee2.jpg?raw=true" alt="Latte"><span class="tag">Hot</span></div>
+            <div class="menu-body">
+              <div class="menu-row"><h3>Latte</h3><span class="price">200,000 <small>L.L</small></span></div>
+              <p>Smooth espresso with plenty of silky steamed milk.</p>
+            </div>
+          </article>
 
- <div class="menu-item">
-        <img src="https://josieandnina.com/wp-content/uploads/2024/04/Chicken-Cutlet-Sandwich-Zoom-Straight-Chicken-Cutlet-Sandwich-9.jpg" alt="Chicken sandwich">
-        <h3>Chicken</h3>
-        <p>about sandwich</p>
-        <span>370,000 L.L</span>
-    </div>
-    <div class="menu-item">
-        <img src="https://www.momables.com/wp-content/uploads/2024/03/Grilled-turkey_RC.jpg" alt="sandwich">
-        <h3>sandwich</h3>
-        <p>about sandwich</p>
-        <span>370,000 L.L</span>
-    </div>
-    <div class="menu-item">
-        <img src="https://www.momables.com/wp-content/uploads/2024/03/Grilled-turkey_RC.jpg" alt="sandwich">
-        <h3>sandwich</h3>
-        <p>about sandwich</p>
-        <span>370,000 L.L</span>
-    </div>
+          <!-- Cold drinks -->
+          <article class="menu-item" data-category="cold">
+            <div class="menu-img"><img loading="lazy" src="https://diethood.com/wp-content/uploads/2018/07/Frappe-Coffee.jpg" alt="Frappe"><span class="tag cold">Cold</span></div>
+            <div class="menu-body">
+              <div class="menu-row"><h3>Frappe</h3><span class="price">300,000 <small>L.L</small></span></div>
+              <p>Iced coffee blended until frothy and refreshing.</p>
+            </div>
+          </article>
+          <article class="menu-item" data-category="cold">
+            <div class="menu-img"><img loading="lazy" src="https://www.cacaobrew.co.uk/cdn/shop/articles/Iced_Chocolate2_bc38211b-194b-4ae7-9c8f-75e5cbb96100.jpg?v=1754420953" alt="Iced Chocolate"><span class="tag cold">Cold</span></div>
+            <div class="menu-body">
+              <div class="menu-row"><h3>Iced Chocolate</h3><span class="price">300,000 <small>L.L</small></span></div>
+              <p>Rich chocolate and cold milk over ice.</p>
+            </div>
+          </article>
 
-</div>
-<h2 class="type-title">Cakes</h2>
-<div class="menu-grid">
- <div class="menu-item">
-        <img src="https://www.sandravalvassori.com/wp-content/uploads/2022/04/Tiramisu-11484.jpg" alt="Tiramisu">
-        <h3>Tiramisu</h3>
-        <p>about cake</p>
-        <span>320,000 L.L</span>
-    </div>
-    <div class="menu-item">
-        <img src="https://carlsbadcravings.com/wp-content/uploads/2022/04/Strawberry-Cheesecake-13.jpg" alt="Strawberry Cheesecake">
-        <h3>Strawberry Cheesecake</h3>
-        <p>about cake</p>
-        <span>350,000 L.L</span>
-    </div>
-    <div class="menu-item">
-        <img src="https://carlsbadcravings.com/wp-content/uploads/2022/04/Strawberry-Cheesecake-13.jpg" alt="cake">
-        <h3>cake</h3>
-        <p>about cake</p>
-        <span>350,000 L.L</span>
-    </div>
-     <div class="menu-item">
-        <img src="https://carlsbadcravings.com/wp-content/uploads/2022/04/Strawberry-Cheesecake-13.jpg" alt="cake">
-        <h3>cake</h3>
-        <p>about cake</p>
-        <span>350,000 L.L</span>
-    </div>
+          <!-- Sandwiches -->
+          <article class="menu-item" data-category="sandwich">
+            <div class="menu-img"><img loading="lazy" src="https://www.momables.com/wp-content/uploads/2024/03/Grilled-turkey_RC.jpg" alt="Turkey and cheese sandwich"><span class="tag food">Sandwich</span></div>
+            <div class="menu-body">
+              <div class="menu-row"><h3>Turkey &amp; Cheese</h3><span class="price">370,000 <small>L.L</small></span></div>
+              <p>Sliced turkey and melted cheese, grilled golden.</p>
+            </div>
+          </article>
+          <article class="menu-item" data-category="sandwich">
+            <div class="menu-img"><img loading="lazy" src="https://josieandnina.com/wp-content/uploads/2024/04/Chicken-Cutlet-Sandwich-Zoom-Straight-Chicken-Cutlet-Sandwich-9.jpg" alt="Chicken sandwich"><span class="tag food">Sandwich</span></div>
+            <div class="menu-body">
+              <div class="menu-row"><h3>Chicken</h3><span class="price">370,000 <small>L.L</small></span></div>
+              <p>Crispy chicken cutlet on fresh bread.</p>
+            </div>
+          </article>
 
-</div>
-   </section>
-   <section id="about" class="about container">
-    <div class="about-text">
-        <h2 class="section-title">About Us</h2>
-        <p>
-            At Ekklesia, we believe in serving coffee that's brewed to perfection ...
-        </p>
-        
-    </div>
-    <div class="about-img">
-        <img src="https://github.com/CodeVibes-MahmoudIbrahim/Coffee-Website/blob/main/about.jpg?raw=true" alt="About Ekklesia Coffee Shop">
-    </div>
-   </section>
-   <footer>
-    <div class="footer-container container"></div>
-      <p>&copy; 2026 Ekklesia. All rights reserved.</p>
-    <div class="social-links">
+          <!-- Cakes -->
+          <article class="menu-item" data-category="cake">
+            <div class="menu-img"><img loading="lazy" src="https://www.sandravalvassori.com/wp-content/uploads/2022/04/Tiramisu-11484.jpg" alt="Tiramisu"><span class="tag sweet">Cake</span></div>
+            <div class="menu-body">
+              <div class="menu-row"><h3>Tiramisu</h3><span class="price">320,000 <small>L.L</small></span></div>
+              <p>Espresso-soaked ladyfingers layered with mascarpone.</p>
+            </div>
+          </article>
+          <article class="menu-item" data-category="cake">
+            <div class="menu-img"><img loading="lazy" src="https://carlsbadcravings.com/wp-content/uploads/2022/04/Strawberry-Cheesecake-13.jpg" alt="Strawberry cheesecake"><span class="tag sweet">Cake</span></div>
+            <div class="menu-body">
+              <div class="menu-row"><h3>Strawberry Cheesecake</h3><span class="price">350,000 <small>L.L</small></span></div>
+              <p>Creamy cheesecake topped with fresh strawberries.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-        <a href="https://www.instagram.com/ekklesia_coffee_shop?igsh=MWRjNnY0eHk3MTM1dw==">
-            <img src="https://github.com/CodeVibes-MahmoudIbrahim/Coffee-Website/blob/main/Instagram_logo.jpg?raw=true" alt="Instagram">
-          
+    <!-- ABOUT -->
+    <section id="about" class="about container">
+      <div class="about-img reveal">
+        <img loading="lazy" src="https://github.com/CodeVibes-MahmoudIbrahim/Coffee-Website/blob/main/about.jpg?raw=true" alt="Inside Ekklesia Coffee Shop">
+        <div class="about-badge"><strong>Every cup</strong><span>brewed fresh</span></div>
+      </div>
+      <div class="about-text reveal">
+        <p class="eyebrow">Our story</p>
+        <h2>More than coffee. A place to belong.</h2>
+        <p>At Ekklesia, we believe in serving coffee that's brewed to perfection. The name comes from the Greek word for <em>gathering</em>, and that's what we want our shop to be: somewhere to slow down, meet friends and enjoy something made with care.</p>
+        <p>From a quick espresso to a slice of tiramisu with someone you love, every order is prepared fresh, just for you.</p>
+        <a href="#menu" class="btn btn-primary">Explore the menu</a>
+      </div>
+    </section>
+
+    <!-- VISIT / CTA -->
+    <section id="visit" class="visit">
+      <div class="container visit-inner reveal">
+        <div>
+          <p class="eyebrow light">Come say hello</p>
+          <h2>Your table is waiting.</h2>
+          <p>Follow us on Instagram for new drinks, specials and opening hours.</p>
+        </div>
+        <a class="btn btn-primary btn-lg" href="https://www.instagram.com/ekklesia_coffee_shop" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          @ekklesia_coffee_shop
         </a>
-        </div>
-   </footer>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#home" class="brand">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M16 26h26v10a13 13 0 0 1-26 0z" fill="currentColor"/>
+          <path d="M42 29h3a5 5 0 0 1 0 10h-4" stroke="currentColor" stroke-width="3.5" fill="none"/>
+          <path d="M24 12c-2 3 2 5 0 8M32 12c-2 3 2 5 0 8" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-name">Ekklesia<small>Coffee Shop</small></span>
+      </a>
+      <ul class="footer-links">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+      <a class="social" href="https://www.instagram.com/ekklesia_coffee_shop" target="_blank" rel="noopener" aria-label="Ekklesia on Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+      </a>
+    </div>
+    <p class="copyright">&copy; <span id="year">2026</span> Ekklesia Coffee Shop. All rights reserved.</p>
+  </footer>
+
+  <a href="#top" class="to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </a>
+
+  <script src="app.js"></script>
 </body>
 </html>
